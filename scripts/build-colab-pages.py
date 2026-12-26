@@ -18,7 +18,7 @@ def page(name, title, body, active=None, nested=False, motion=False):
     prefix = '../' if nested else ''
     nav = ''.join(f'<a href="{prefix}{key}.html"' + (' aria-current="page"' if key == (active or name) else '') + f'>{label}</a>' for key,label in NAV)
     scripts = f'<script src="{prefix}lesson.js?v=6" defer></script>' + (f'<script src="{prefix}algorithm-motion.js?v=5" defer></script>' if motion else '')
-    document = f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="알고리즘 시각화, 공통 데이터, Google Colab 실행 코드"><title>{e(title)}</title><link rel="stylesheet" href="{prefix}lesson.css?v=6"></head><body><a class="skip" href="#main">본문 바로가기</a><div class="nav-wrap"><nav aria-label="탐구 메뉴">{nav}</nav></div><main id="main">{body}</main><footer class="footer"><a href="{prefix}../../index.html">기존 실험 모음 ↗</a></footer>{scripts}</body></html>'''
+    document = f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="알고리즘 시각화, 공통 데이터, Google Colab 실행 코드"><title>{e(title)}</title><link rel="stylesheet" href="{prefix}lesson.css?v=7"></head><body><a class="skip" href="#main">본문 바로가기</a><div class="nav-wrap"><nav aria-label="탐구 메뉴">{nav}</nav></div><main id="main">{body}</main><footer class="footer"><a href="{prefix}../../index.html">기존 실험 모음 ↗</a></footer>{scripts}</body></html>'''
     file = DEST / (f'algorithms/{name}.html' if nested else f'{name}.html')
     file.parent.mkdir(parents=True, exist_ok=True)
     file.write_text(document, encoding='utf-8')
