@@ -1,7 +1,7 @@
 
 :root{color-scheme:light!important;--site-background:#fff!important;--site-on-background:#202020!important;--site-secondary:#f5f5f5!important;--site-on-secondary:#222!important;--paper:#fff!important;--card:#fff!important;--ink:#222!important;--muted:#666!important;--line:#dedede!important;--blue2:#fff!important;--gold:#fff!important;--green:#fff!important;--red:#fff!important;--site-radius-scale:0!important}
 html,body,#app{background-color:#fff!important;color:#222;color-scheme:light!important}
-body{font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif!important}
+body{word-break:keep-all;overflow-wrap:break-word;font-family:system-ui,-apple-system,"Malgun Gothic",sans-serif!important}
 *{box-shadow:none!important}
 .program-nav{max-width:1240px;padding:12px 22px;display:flex;gap:22px;margin:0 auto;border-bottom:1px solid #e2e2e2;background:#fff;font-size:14px;color:#555}.program-nav a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .embedded .program-nav{display:none}
